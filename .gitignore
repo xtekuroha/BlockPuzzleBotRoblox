@@ -1,0 +1,60 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+.env.*
+*.local
+
+# Packaging and build output
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+wheelhouse/
+*.whl
+*.tar.gz
+
+# Runtime and diagnostic output
+debug/
+debug-*.png
+outputs/
+logs/
+*.log
+*.tmp
+*.bak
+reports/
+_audit/
+tmp/
+temp/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local agent/tool state, never part of the product
+.agent-teams/
+.planning/
+.memsearch/
+AGENTS.md
+CLAUDE.md
+.cursor/
+.claude/

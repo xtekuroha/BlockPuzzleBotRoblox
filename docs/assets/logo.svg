@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">BlockPuzzleBotRoblox logo</title>
+  <desc id="desc">A geometric puzzle block on an 8 by 8 grid with computer-vision corner brackets and a target cell.</desc>
+  <rect x="2" y="2" width="92" height="92" rx="18" fill="#111827" stroke="#31415F" stroke-width="2"/>
+  <g stroke="#27344D" stroke-width="0.8" opacity="0.9">
+    <path d="M18 18h60v60H18z" fill="none"/>
+    <path d="M25.5 18v60M33 18v60M40.5 18v60M48 18v60M55.5 18v60M63 18v60M70.5 18v60M18 25.5h60M18 33h60M18 40.5h60M18 48h60M18 55.5h60M18 63h60M18 70.5h60"/>
+  </g>
+  <g fill="#4C7DFF">
+    <rect x="26" y="26" width="13" height="13" rx="2.5"/>
+    <rect x="40" y="26" width="13" height="13" rx="2.5"/>
+    <rect x="26" y="40" width="13" height="13" rx="2.5"/>
+  </g>
+  <rect x="40" y="40" width="13" height="13" rx="2.5" fill="#61E4D4"/>
+  <g fill="none" stroke="#61E4D4" stroke-width="2.2" stroke-linecap="square">
+    <path d="M13 24V13h11"/>
+    <path d="M72 13h11v11"/>
+    <path d="M83 72v11H72"/>
+  </g>
+  <g stroke="#FFB454" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="62.5" cy="62.5" r="7"/>
+    <path d="M62.5 51.5v5M62.5 68.5v5M51.5 62.5h5M68.5 62.5h5"/>
+  </g>
+  <circle cx="62.5" cy="62.5" r="2.2" fill="#FFB454"/>
+</svg>
